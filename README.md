@@ -24,7 +24,7 @@ _Top row: Real anime faces from dataset | Bottom row: Generated faces from train
 
 ### Training Progression
 
-![Generated Faces Evolution](./images/generated%20faces.png)
+![Generated Faces Evolution](./images/image%20progression.png)
 _Evolution of generated faces across training epochs showing quality improvement_
 
 ### Dataset Analysis
@@ -184,13 +184,13 @@ python anime-face.py
 - **Visualization**: Matplotlib, Seaborn
 - **Computing**: Apple M3 GPU (MPS backend)
 
-## 👤 Author
+## 📬 Contact
 
-**Your Name**
+For questions, suggestions, or collaboration opportunities, please reach out through GitHub issues or direct contact.
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+📩 **Email**: [john@johnpospisil.com](mailto:john@johnpospisil.com)  
+🐦 **Twitter/X**: [@audiofreak7](https://x.com/audiofreak7)  
+🔗 **LinkedIn**: [John Pospisil](https://www.linkedin.com/in/johnpospisil/)
 
 ## 📝 License
 
