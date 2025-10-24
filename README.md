@@ -24,7 +24,7 @@ _Top row: Real anime faces from dataset | Bottom row: Generated faces from train
 
 ### Training Progression
 
-![Generated Faces Evolution](./images/image%20progression.png)
+![Generated Faces Evolution](./images/image_progression.png)
 _Evolution of generated faces across training epochs showing quality improvement_
 
 ### Dataset Analysis
@@ -171,7 +171,7 @@ python anime-face.py
 
 - **DCGAN Paper**: [Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks](https://arxiv.org/abs/1511.06434) (Radford et al., 2015)
 - **Original GAN**: [Generative Adversarial Networks](https://arxiv.org/abs/1406.2661) (Goodfellow et al., 2014)
-- **Dataset**: Anime Face Dataset (Kaggle)
+- **Dataset**: [Anime Face Dataset](https://www.kaggle.com/datasets/splcher/animefacedataset) (Kaggle)
 
 ## 🛠️ Technologies Used
 
